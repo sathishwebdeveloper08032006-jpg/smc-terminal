@@ -36,6 +36,7 @@ function RootDocument({ children }: { children: React.ReactNode }) {
       </head>
       <body>
         {children}
+        <div id="modal-root"></div>
         <TanStackDevtools
           config={{
             position: 'bottom-right',
