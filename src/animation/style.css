@@ -1,0 +1,32 @@
+/* =========================================================
+GLOBAL MOTION SYSTEM
+========================================================= */
+
+.reduce-motion *,
+.reduce-motion *::before,
+.reduce-motion *::after {
+
+  animation-duration:
+    0.12s !important;
+
+  transition-duration:
+    0.12s !important;
+}
+
+.no-motion *,
+.no-motion *::before,
+.no-motion *::after {
+
+  animation: none !important;
+
+  transition: none !important;
+
+  scroll-behavior:
+    auto !important;
+}
+
+.no-motion .ambient-particles,
+.no-motion .ambient-particle {
+
+  display: none !important;
+}
